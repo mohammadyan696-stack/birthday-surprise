@@ -20,7 +20,7 @@ document.getElementById('passwordForm').addEventListener('submit', function (eve
 /* Memory gallery lightbox */
 const lightbox = document.getElementById('lightbox');
 const lightboxImage = document.getElementById('lightboxImage');
-document.querySelectorAll('.memory-card').forEach(card => {
+document.querySelectorAll('.collage-card').forEach(card => {
   card.addEventListener('click', () => {
     lightboxImage.src = card.dataset.full;
     lightbox.classList.add('open');
