@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+:root { --ink:#4d382b; --gold:#9a6335; --cream:#fff8ed; }
+* { box-sizing:border-box; }
+html,body { margin:0; min-height:100%; font-family:'Nunito',sans-serif; color:var(--ink); }
+body { background:#17130f; }
+button,input { font:inherit; }
+.page { display:none; min-height:100svh; width:100%; position:relative; overflow:hidden; }
+.page.active { display:flex; }
+.page1 { align-items:center; justify-content:center; text-align:center; background: url('assets/page1-sunflower.jpg') center/cover no-repeat; }
+.page1-content { padding:28px; display:flex; flex-direction:column; align-items:center; gap:15px; }
+.blue-butterfly { font-size:clamp(58px,18vw,100px); filter:drop-shadow(0 8px 12px #6c8b8b55); animation:float 3s ease-in-out infinite; }
+.page1 h1 { cursor:pointer; font:clamp(32px,8vw,48px) 'Playfair Display',serif; color:#426c91; text-shadow:0 2px 12px #fff8; margin:0; }
+.primary-btn { border:0; border-radius:30px; padding:13px 27px; color:#fffaf2; background:linear-gradient(135deg,#8c684b,#bd8a58); box-shadow:0 7px 18px #65452d33; font-weight:700; letter-spacing:.3px; cursor:pointer; }
+.page1 .primary-btn { margin-top:8px; }
+.page2 { align-items:center; justify-content:center; padding:24px; background:radial-gradient(circle at top,#fff4df,#e8d2b9 58%,#c9a98d); }
+.password-card { width:min(100%,360px); text-align:center; padding:34px 25px; border:1px solid #fff9; border-radius:25px; background:#fffaf0d9; box-shadow:0 20px 55px #62472e22; }
+.tiny-flower { font-size:36px; }
+.eyebrow { font-size:11px; letter-spacing:3px; font-weight:700; color:#94704e; }
+.password-card h2 { font:34px 'Playfair Display',serif; margin:8px 0; }
+.muted { color:#8a7868; font-size:14px; }
+.password-card input { width:100%; padding:14px 16px; border:1px solid #d8c3ac; border-radius:14px; background:#fffdf9; outline:none; text-align:center; margin:14px 0; }
+.password-card input:focus { border-color:#a67c55; box-shadow:0 0 0 3px #a67c5520; }
+.error { color:#a34839; font-size:13px; min-height:18px; }
+.page3 { align-items:center; justify-content:center; text-align:center; padding:30px 22px; background:url('assets/page3-birthday.jpg') center/100% 100% no-repeat; }
+.birthday-copy { width:min(100%,500px); padding:25px 12px; }
+.birthday-copy .eyebrow { color:#476b57; }
+.birthday-copy h2 { color:#285c48; font:clamp(38px,10vw,58px)/1.13 'Playfair Display',serif; margin:15px 0 12px; }
+.birthday-copy h2 span { font-style:italic; }
+.birthday-copy h3 { color:#8c5d36; font:italic 25px 'Playfair Display',serif; margin:12px 0; }
+.birthday-copy p:not(.eyebrow) { color:#5d5548; font-size:15px; margin:15px auto 24px; }
+.page3 .primary-btn { background:#35654f; }
+.page4 { align-items:flex-start; justify-content:center; padding:24px 15px 45px; background:url('assets/page4-letter.jpg') center/cover fixed no-repeat; }
+.letter-paper { width:min(100%,650px); margin:8px auto; padding:28px clamp(20px,6vw,42px); border-radius:8px; background:#fff8e8d9; border:1px solid #b78c5b77; box-shadow:0 10px 35px #4b2c1422; }
+.letter-kicker { text-align:center; letter-spacing:3px; font-size:10px; color:#96704d; font-weight:700; }
+.letter-paper h2 { text-align:center; font:italic 32px 'Playfair Display',serif; color:#805331; margin:8px 0 24px; }
+.letter-text { font-size:15px; line-height:1.9; color:#4c392b; overflow-wrap:anywhere; }
+.letter-text p { margin:0 0 19px; }
+.signature { text-align:right; font:italic 20px 'Playfair Display',serif; color:#875b37; }
+.letter-decor { position:fixed; top:18%; display:flex; flex-direction:column; gap:35px; font-size:21px; opacity:.88; pointer-events:none; }
+.letter-decor.left { left:5px; }
+.letter-decor.right { right:5px; }
+.text-btn { display:block; margin:18px auto 0; border:1px solid #a77d56; color:#795435; background:transparent; border-radius:22px; padding:9px 20px; }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+@media(max-width:420px){ .letter-decor{font-size:16px;gap:25px} .letter-paper{padding:24px 19px} .letter-text{font-size:14px;line-height:1.85} }
+
+
+/* Page 4 -> Page 5 actions */
+.letter-actions { display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin-top:18px; }
+.letter-actions .text-btn { margin:0; }
+
+/* Page 5 — clean memory album */
+.page5 { display:none; flex-direction:column; align-items:center; padding:34px 16px 48px; overflow:visible; background:linear-gradient(180deg,#f8f1e9,#f3e8dc 48%,#f9f4ed); color:#4d382b; }
+.page5.active { display:flex; }
+.memory-header { width:min(100%,720px); text-align:center; margin:4px auto 24px; }
+.memory-header h2 { margin:9px 0; color:#75543e; font:clamp(34px,8vw,48px) 'Playfair Display',serif; }
+.memory-header p:not(.eyebrow) { color:#8a7564; font-size:14px; }
+.memory-grid { width:min(100%,980px); display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.memory-card { position:relative; display:block; padding:5px; border:1px solid #e7d8c7; border-radius:5px; background:#fffdf8; box-shadow:0 5px 16px #61472b12; cursor:pointer; overflow:hidden; }
+.memory-card:nth-child(5n + 1) { transform:rotate(-1deg); }
+.memory-card:nth-child(5n + 3) { transform:rotate(1deg); }
+.memory-card img { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:2px; background:#eadfD3; }
+.memory-number { position:absolute; right:10px; bottom:9px; padding:3px 7px; border-radius:20px; color:#fff; background:#3b3029a8; font-size:10px; }
+.memory-back { margin:16px auto 0; }
+.lightbox { position:fixed; inset:0; z-index:20; display:none; align-items:center; justify-content:center; padding:22px; background:#100d0beF; }
+.lightbox.open { display:flex; }
+.lightbox img { max-width:100%; max-height:86svh; object-fit:contain; border-radius:5px; box-shadow:0 12px 40px #0008; }
+.lightbox-close { position:absolute; top:12px; right:16px; border:0; background:transparent; color:white; font-size:38px; cursor:pointer; }
+@media(min-width:620px) { .memory-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; } }
+@media(min-width:900px) { .memory-grid { grid-template-columns:repeat(4,minmax(0,1fr)); } }
