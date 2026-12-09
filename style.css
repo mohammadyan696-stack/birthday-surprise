@@ -316,3 +316,39 @@ body {
   .collage-caption { font-size: .8rem; }
   .collage-card { width: calc(100% - 20px); margin: 0 10px 12px; }
 }
+
+/* Dedicated birthday-wish video page */
+.page6 {
+  flex-direction: column;
+  align-items: center;
+  padding: 34px 16px 48px;
+  overflow: visible;
+  background: linear-gradient(180deg, #fff8fc, #f2f7ff 55%, #fff7fb);
+  color: #35465f;
+}
+.page6.active { display: flex; }
+.page6 .video-card {
+  width: min(100%, 820px);
+  margin: 12px auto 14px;
+  padding: 10px;
+  border: 1px solid #e9d1e3;
+  border-radius: 16px;
+  background: #ffffffdf;
+  box-shadow: 0 7px 20px #8d9fbd20;
+}
+.page6 .video-card iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  max-height: 78svh;
+  border: 0;
+  border-radius: 10px;
+  background: #15131a;
+}
+.video-open-link {
+  display: inline-block;
+  margin: 0 auto 20px;
+  color: #527da7;
+  font-size: .9rem;
+  text-align: center;
+}

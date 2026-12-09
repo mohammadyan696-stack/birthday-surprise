@@ -107,13 +107,6 @@
         </button>
       </details>
       <details class="collage-group">
-        <summary><span class="collage-title">My favourite kind of ordinary</span><span class="collage-caption">Even an ordinary day feels special when we share it.</span><span class="collage-count">10 photos</span></summary>
-        <button class="collage-card" type="button" data-full="assets/gallery/collage-05.webp" aria-label="Open collage: My favourite kind of ordinary">
-          <img src="assets/gallery/collage-05.webp" alt="My favourite kind of ordinary" loading="lazy">
-          <span class="collage-open-label">Tap to view</span>
-        </button>
-      </details>
-      <details class="collage-group">
         <summary><span class="collage-title">Always my favourite view</span><span class="collage-caption">A few more moments I never want to forget.</span><span class="collage-count">4 photos</span></summary>
         <button class="collage-card" type="button" data-full="assets/gallery/collage-06.webp" aria-label="Open collage: Always my favourite view">
           <img src="assets/gallery/collage-06.webp" alt="Always my favourite view" loading="lazy">
@@ -128,7 +121,28 @@
         </button>
       </details>
     </div>
-    <button class="text-btn memory-back" onclick="goToPage(4)">Back to my letter</button>
+    <div class="gallery-actions">
+      <button class="text-btn memory-back" onclick="goToPage(4)">Back to my letter</button>
+      <button class="primary-btn" onclick="goToPage(6)">Open My Birthday Wish 🦋</button>
+    </div>
+  </section>
+
+  <section class="page page6" id="page6">
+    <header class="memory-header">
+      <p class="eyebrow">A LITTLE MESSAGE FROM MY HEART</p>
+      <h2>For you my Lokkhi Butterfly🦋💙</h2>
+      <p>One little video, made just for you. 💙</p>
+    </header>
+    <div class="video-card">
+      <iframe
+        src="https://drive.google.com/file/d/1oWbgyPArcF_7PSo8eE6SbPnTAMwDu39f/preview"
+        title="For you my Lokkhi Butterfly🦋💙"
+        allow="autoplay; fullscreen"
+        allowfullscreen
+        loading="lazy"></iframe>
+    </div>
+    <a class="video-open-link" href="https://drive.google.com/file/d/1oWbgyPArcF_7PSo8eE6SbPnTAMwDu39f/view" target="_blank" rel="noopener">If the video doesn't play, open it in Google Drive</a>
+    <button class="text-btn memory-back" onclick="goToPage(5)">Back to our photos</button>
   </section>
   <div class="lightbox" id="lightbox" aria-hidden="true">
     <button class="lightbox-close" type="button" aria-label="Close photo">×</button>
