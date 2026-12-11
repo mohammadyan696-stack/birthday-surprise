@@ -9,7 +9,29 @@
 </head>
 <body>
 <main class="site">
-  <section class="page page1 active" id="page1">
+  <!-- New opening candle-wish page. Existing pages below remain unchanged. -->
+  <section class="page candle-page active" id="page0" aria-label="Make a birthday wish">
+    <div class="candle-content">
+      <p class="candle-eyebrow">A LITTLE BIRTHDAY MAGIC</p>
+      <h1>Make a Wish,<br><span>My Butterfly</span> 🦋</h1>
+      <div class="candle-stage" id="candleStage">
+        <div class="candle-glow"></div>
+        <div class="flame" id="candleFlame"><span></span></div>
+        <div class="candle-wick"></div>
+        <div class="candle-body"><i></i><b></b></div>
+        <div class="candle-drips"></div>
+        <div class="candle-base"></div>
+        <div class="candle-smoke" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
+      <p class="candle-instruction" id="candleInstruction">Close your eyes, make a wish, and blow the candle. 💙</p>
+      <button class="primary-btn candle-mic-btn" id="enableMicBtn" type="button">Enable microphone 🎙️</button>
+      <button class="candle-fallback" id="blowButton" type="button">Or tap here to blow the candle</button>
+      <p class="candle-status" id="candleStatus" aria-live="polite">Allow microphone access, then gently blow towards your phone.</p>
+      <p class="candle-after" id="candleAfter">Your wish is on its way, My Butterfly 🦋💙</p>
+    </div>
+  </section>
+
+  <section class="page page1" id="page1">
     <div class="page1-content">
       <div class="blue-butterfly" aria-hidden="true">🦋</div>
       <h1 role="button" tabindex="0" onclick="goToPage(2)" onkeydown="if(event.key==='Enter'||event.key===' '){goToPage(2)}">For My Butterfly</h1>

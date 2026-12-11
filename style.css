@@ -352,3 +352,55 @@ body {
   font-size: .9rem;
   text-align: center;
 }
+
+
+/* New opening candle-wish page */
+.candle-page {
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:28px 20px;
+  color:#fff8fc;
+  background:
+    radial-gradient(ellipse at 50% 43%, #354d70 0%, #19283f 38%, #101827 76%, #0b1220 100%);
+}
+.candle-page::before { content:"🦋"; top:8%; left:9%; color:#c6e6ff; opacity:.8; }
+.candle-page::after { content:"✦  ♡"; right:8%; bottom:9%; color:#f5c6df; opacity:.75; }
+.candle-content { width:min(100%,440px); display:flex; flex-direction:column; align-items:center; gap:13px; padding:18px 8px; }
+.candle-eyebrow { margin:0; color:#d6b6d3; font-size:10px; font-weight:800; letter-spacing:3.5px; }
+.candle-content h1 { margin:0; color:#fff4fb; font:clamp(31px,8vw,43px)/1.2 'Playfair Display',serif; text-shadow:0 3px 22px #a7c9ff55; }
+.candle-content h1 span { color:#b9dcff; font-style:italic; }
+.candle-stage { position:relative; width:190px; height:235px; display:flex; align-items:flex-end; justify-content:center; margin:3px auto 0; }
+.candle-glow { position:absolute; width:190px; height:190px; bottom:4px; border-radius:50%; background:#ffc66b22; filter:blur(23px); transition:opacity .8s ease; }
+.candle-body { position:absolute; bottom:14px; width:58px; height:126px; border-radius:12px 12px 8px 8px; background:linear-gradient(90deg,#d9d8ef,#fff9ff 28%,#f6e9fa 72%,#c9c4df); box-shadow:inset 7px 0 10px #fff9, inset -8px 0 12px #827da655, 0 9px 22px #0005; }
+.candle-body i { position:absolute; top:13px; left:8px; width:8px; height:80px; border-radius:9px; background:#fff9; }
+.candle-body b { position:absolute; top:0; left:0; width:100%; height:17px; border-radius:50%; background:#fff8ff; }
+.candle-wick { position:absolute; z-index:2; bottom:138px; width:3px; height:16px; border-radius:3px; background:#51404b; }
+.candle-drips { position:absolute; z-index:2; bottom:120px; width:58px; height:22px; background:radial-gradient(ellipse at 22% 0%,#fff9ff 0 9px,transparent 10px),radial-gradient(ellipse at 70% 0%,#f7eafa 0 8px,transparent 9px); }
+.candle-base { position:absolute; bottom:8px; width:112px; height:15px; border-radius:50%; background:linear-gradient(#e9d8ef,#a9a6c7); box-shadow:0 8px 18px #0005; }
+.flame { position:absolute; z-index:4; bottom:151px; width:23px; height:43px; border-radius:55% 45% 55% 45%; transform:rotate(2deg); background:radial-gradient(ellipse at 50% 68%,#fffde0 0 17%,#ffe78a 32%,#ffad43 64%,#ff7c35 83%); filter:drop-shadow(0 0 9px #ffbf55) drop-shadow(0 0 22px #ff9d42aa); transform-origin:50% 90%; animation:flameFlicker .8s ease-in-out infinite alternate; transition:opacity .35s,transform .5s; }
+.flame span { position:absolute; width:9px; height:20px; left:7px; top:13px; border-radius:50%; background:#fffce0; }
+@keyframes flameFlicker { from{transform:rotate(-4deg) scale(.96)} to{transform:rotate(5deg) scale(1.04)} }
+.candle-smoke { position:absolute; z-index:5; bottom:157px; left:50%; width:50px; height:100px; transform:translateX(-50%); pointer-events:none; opacity:0; }
+.candle-smoke span { position:absolute; bottom:0; left:50%; width:13px; height:36px; border-radius:50%; border-left:3px solid #dce6f1aa; filter:blur(1px); opacity:0; }
+.candle-smoke span:nth-child(2) { left:35%; height:49px; }
+.candle-smoke span:nth-child(3) { left:60%; height:42px; }
+.candle-page.blown .flame { opacity:0; transform:translateY(-12px) scale(.2); }
+.candle-page.blown .candle-glow { opacity:0; }
+.candle-page.blown .candle-smoke { opacity:1; }
+.candle-page.blown .candle-smoke span { animation:smokeRise 2s ease-out forwards; }
+.candle-page.blown .candle-smoke span:nth-child(2) { animation-delay:.18s; }
+.candle-page.blown .candle-smoke span:nth-child(3) { animation-delay:.35s; }
+@keyframes smokeRise { 0%{opacity:0;transform:translateY(0) scale(.6)} 20%{opacity:.8} 100%{opacity:0;transform:translate(9px,-85px) scale(2.1)} }
+.candle-instruction { margin:0; color:#e8e5f4; font-size:14px; line-height:1.6; }
+.candle-mic-btn { margin-top:3px; background:linear-gradient(120deg,#d978a9,#6fa8d3); }
+.candle-fallback { border:0; padding:5px 12px; color:#c8dff5; background:transparent; text-decoration:underline; text-underline-offset:4px; font-size:12px; cursor:pointer; }
+.candle-status { min-height:17px; margin:0; color:#aabbd0; font-size:11px; line-height:1.5; }
+.candle-after { display:none; margin:4px 0 0; color:#f8d8eb; font:italic 20px 'Playfair Display',serif; }
+.candle-page.blown .candle-after { display:block; animation:wishAppear .9s ease both; }
+.candle-page.blown .candle-instruction,
+.candle-page.blown .candle-mic-btn,
+.candle-page.blown .candle-fallback,
+.candle-page.blown .candle-status { display:none; }
+@keyframes wishAppear { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+@media(prefers-reduced-motion:reduce) { .flame,.candle-page.blown .candle-smoke span { animation:none !important; } }
